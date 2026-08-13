@@ -98,3 +98,4 @@ Users can dynamically filter the dashboard using:
 * Compare current sales performance with the previous year
 * Analyze sales distribution across different cities
 * Track MTD performance throughout the year
+* https://github.com/arorachirag28/Mobile-Sales-Dashboard/blob/main/Mobile%20Sales%20Dashboard.png
